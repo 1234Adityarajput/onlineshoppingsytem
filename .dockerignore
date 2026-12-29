@@ -1,0 +1,8 @@
+.git
+.env
+.gitignore
+render.yaml
+README.md
+alphaware_2/readme.txt
+alphaware_2/alphaware/db/alphaware.sql
+alphaware_2/alphaware/db/d1_schema.sql
